@@ -8,6 +8,6 @@ A simple weather app that shows real-time weather data using API.
 - Real-time data using API  
 - Dynamic background based on weather
 
-##  Tech
+##  Technologies
 HTML, CSS, JavaScript, Opeanweathermap
 
